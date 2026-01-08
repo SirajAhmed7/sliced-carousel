@@ -1,27 +1,22 @@
-import { useRef } from "react";
 import { ReactLenis } from "lenis/react";
-import { gsap } from "gsap";
-import { useGSAP } from "@gsap/react";
-import { cn } from "./lib/utils";
 import Header from "./Header";
-
-gsap.registerPlugin();
+import SlicedCarousel from "./SlicedCarousel";
 
 function App() {
-  const container = useRef();
-
-  useGSAP(
-    () => {
-      // Animation here
-    },
-    { scope: container }
-  );
+  const videosData = [
+    { src: "/videos/vid-3.mp4", title: "Modern Elegance" },
+    { src: "/videos/vid-1.mp4", title: "Coastal Comfort" },
+    { src: "/videos/vid-2.mp4", title: "Mediterranean Retreat" },
+    { src: "/videos/vid-4.mp4", title: "Open Loft Living" },
+    { src: "/videos/vid-5.mp4", title: "Minimalist Haven" },
+  ];
 
   return (
     <>
       <ReactLenis root />
-      <div ref={container} className="min-h-screen">
+      <div className="min-h-screen">
         <Header projectName={"Sliced Carousel"} githubLink={"#"} />
+        <SlicedCarousel data={videosData} />
       </div>
     </>
   );
