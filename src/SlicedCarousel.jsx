@@ -248,7 +248,7 @@ function SlicedCarousel({ data, className }) {
           <div className="row-start-1 col-start-1 self-end sm:self-auto pb-5 sm:pb-0 flex items-center justify-center relative z-10">
             <button
               ref={btnPrevRef}
-              className="btn-prev size-16 lg:size-28 rounded-full flex items-center justify-center text-white bg-gray-50/10 border border-gray-50/10 backdrop-filter-[url(#glassFilter)] relative cursor-pointer disabled:cursor-auto drop-shadow-2xl drop-shadow-gray-900 transition-opacity duration-300"
+              className="btn-prev size-16 lg:size-28 rounded-full flex items-center justify-center text-white bg-gray-50/10 border border-gray-50/10 backdrop-filter-[url(#glassFilter)] relative cursor-pointer disabled:cursor-auto drop-shadow-2xl drop-shadow-gray-900 transition-all duration-300 hover:-translate-y-[5%] hover:scale-105 active:translate-y-0 disabled:pointer-events-none"
               disabled
               style={{ opacity: 0.3 }}
             >
@@ -354,7 +354,7 @@ function SlicedCarousel({ data, className }) {
           <div className="row-start-1 col-start-2 sm:col-start-3 lg:col-start-5 self-end sm:self-auto pb-5 sm:pb-0 flex items-center justify-center relative z-10">
             <button
               ref={btnNextRef}
-              className="btn-next size-16 lg:size-28 rounded-full flex items-center justify-center text-white bg-gray-50/10 border border-gray-50/10 backdrop-filter-[url(#glassFilter)] relative cursor-pointer disabled:cursor-auto drop-shadow-2xl drop-shadow-gray-900 transition-opacity duration-300"
+              className="btn-next size-16 lg:size-28 rounded-full flex items-center justify-center text-white bg-gray-50/10 border border-gray-50/10 backdrop-filter-[url(#glassFilter)] relative cursor-pointer disabled:cursor-auto drop-shadow-2xl drop-shadow-gray-900 transition-all duration-300 hover:-translate-y-[5%] hover:scale-105 active:translate-y-0 disabled:pointer-events-none"
             >
               <ChevronRight
                 size={isTabOrMobile ? 24 : 48}
