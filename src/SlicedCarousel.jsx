@@ -28,7 +28,7 @@ function SlicedCarousel({ data, className }) {
         {
           opacity: 1,
         },
-        "slide-0"
+        "slide-0",
       );
       data.forEach((item, i) => {
         tl.to(
@@ -38,7 +38,7 @@ function SlicedCarousel({ data, className }) {
             ease: "power1.inOut",
             yPercent: (i + 1) * -100,
           },
-          `slide-${i + 1}`
+          `slide-${i + 1}`,
         );
         tl.to(
           ".col-shutter",
@@ -54,7 +54,7 @@ function SlicedCarousel({ data, className }) {
               each: shutterStagger,
             },
           },
-          "<"
+          "<",
         );
 
         tl.set(`.sliced-carousel-vid-${i + 1}`, {
@@ -138,7 +138,7 @@ function SlicedCarousel({ data, className }) {
       scope: container,
       dependencies: [data, isTabOrMobile],
       revertOnUpdate: true,
-    }
+    },
   );
 
   return (
@@ -158,12 +158,13 @@ function SlicedCarousel({ data, className }) {
             >
               <video
                 src={item.src}
+                poster={item.poster}
                 preload="metadata"
                 muted
                 autoPlay
                 loop
                 className={cn(
-                  "absolute top-0 left-0 size-full object-cover pointer-events-none"
+                  "absolute top-0 left-0 size-full object-cover pointer-events-none",
                 )}
               />
             </div>
@@ -172,7 +173,7 @@ function SlicedCarousel({ data, className }) {
 
         <div
           className={cn(
-            "absolute inset-0 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 items-center bg-gray-950/15"
+            "absolute inset-0 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 items-center bg-gray-950/15",
           )}
         >
           {new Array(5).fill(1).map((_, i) => (
@@ -181,7 +182,7 @@ function SlicedCarousel({ data, className }) {
                 "w-px h-full bg-gray-50/50 row-start-1 relative z-1",
                 i === 0 ? "opacity-0 invisible" : null,
                 i === 2 ? "hidden sm:block" : null,
-                i > 2 ? "hidden lg:block" : null
+                i > 2 ? "hidden lg:block" : null,
               )}
               style={{
                 gridColumnStart: i + 1,
@@ -196,7 +197,7 @@ function SlicedCarousel({ data, className }) {
                 <h2
                   className={cn(
                     "slide-title text-lg lg:text-xl text-white",
-                    i > 0 ? "absolute top-0 left-0 size-full" : ""
+                    i > 0 ? "absolute top-0 left-0 size-full" : "",
                   )}
                   style={{
                     transform: `translateY(${i * 100}%)`,
@@ -215,7 +216,7 @@ function SlicedCarousel({ data, className }) {
                 <span
                   className={cn(
                     "slide-number inline-block",
-                    i > 0 ? "absolute top-0 left-0 size-full" : ""
+                    i > 0 ? "absolute top-0 left-0 size-full" : "",
                   )}
                   style={{
                     transform: `translateY(${i * 100}%)`,
@@ -236,7 +237,7 @@ function SlicedCarousel({ data, className }) {
               className={cn(
                 "col-shutter size-full bg-gray-900 row-start-1 relative z-0 origin-right scale-x-0",
                 i === 2 ? "hidden sm:block" : null,
-                i > 2 ? "hidden lg:block" : null
+                i > 2 ? "hidden lg:block" : null,
               )}
               style={{
                 gridColumnStart: i + 1,
